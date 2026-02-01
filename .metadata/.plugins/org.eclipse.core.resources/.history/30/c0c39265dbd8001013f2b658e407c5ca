@@ -1,0 +1,8 @@
+package com.track.tracking_service.consumer;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class OrderEventConsumer {
+	
+}

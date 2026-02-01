@@ -1,0 +1,5 @@
+package com.track.tracking_service.consumer;
+
+public class OrderEventConsumer {
+
+}

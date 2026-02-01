@@ -1,0 +1,131 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=2 cm, % seperation between body and page edge from the top
+    bottom=2 cm, % seperation between body and page edge from the bottom
+    left=2 cm, % seperation between body and page edge from the left
+    right=2 cm, % seperation between body and page edge from the right
+    footskip=1.0 cm, % seperation between body and footer
+    % showframe % for debugging 
+]{geometry} % for adjusting page geometry
+\usepackage{titlesec} % for customizing section titles
+\usepackage[dvipsnames]{xcolor} % for coloring text
+\definecolor{primaryColor}{RGB}{0, 0, 0} % define primary color
+\usepackage{enumitem} % for customizing lists
+\usepackage{amsmath} % for math
+\usepackage[
+    pdftitle={Roshan Kumar - Java Backend Developer},
+    pdfauthor={Roshan Kumar},
+    pdfcreator={LaTeX},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} % for links, metadata and bookmarks
+\usepackage{calc} % for calculating lengths
+\usepackage{bookmark} % for bookmarks
+\usepackage{lastpage} % for getting the total number of pages
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Some settings:
+\raggedright
+\pagestyle{empty} % no header or footer
+\setcounter{secnumdepth}{0} % no section numbering
+\setlength{\parindent}{0pt} % no indentation
+\setlength{\topskip}{0pt} % no top skip
+\pagenumbering{gobble} % no page numbering
+
+\titleformat{\section}{\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{0pt}{0.3 cm}{0.2 cm} % section title spacing
+
+\renewcommand\labelitemi{$\bullet$} % custom bullet points
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=20pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights
+
+
+\begin{document}
+
+    \begin{center}
+        {\fontsize{25 pt}{25 pt}\selectfont Roshan Kumar}
+        
+        \vspace{5 pt}
+        
+        Noida | \href{mailto:roshansinghse@gmail.com}{roshansinghse@gmail.com} | \href{tel:+918076676166}{8076676166} | \href{https://linkedin.com/in/roshan-singh-5336051a9}{LinkedIn} | \href{https://github.com/shady-bit}{GitHub}
+    \end{center}
+
+    \vspace{0.3 cm}
+
+    \section{Summary}
+    Java Backend Engineer with 4+ years of hands-on experience building and scaling
+microservices-based backend systems for enterprise and banking platforms.
+Strong expertise in Java (8/17), Spring Boot, Hibernate, Apache Kafka, and REST APIs,
+with solid experience in concurrent programming, database optimization, and
+production-grade distributed systems. Experienced in Agile environments and
+modern DevOps tooling including Docker, Git, and CI pipelines.
+
+    \section{Technical Skills}
+    \begin{itemize}[leftmargin=20pt]
+        \item \textbf{Backend:} Java 8 / 17, Spring Boot, Spring Security, Hibernate/JPA, REST APIs, Microservices Architecture, Kafka, JUnit 5, Mockito, Maven, Multithreading & Concurrent Programming
+        \item \textbf{Database:} Microsoft SQL Server, PostgreSQL
+        \item \textbf{DevOps / Tools:} Git, GitHub, Docker, CI/CD exposure, Postman, Jira
+        \item \textbf{Frontend:} JavaScript, HTML, CSS
+    \end{itemize}
+
+    \section{Experience}
+
+    \textbf{Software Engineer (Consultant)} | Infogain -- Noida | June 2022 - Present
+    \begin{highlights}
+        \item Designed and developed scalable microservices using Java, Spring Boot, and Hibernate for enterprise-scale banking platforms (NCR Atleos).
+        \item Implemented RESTful APIs with a strong focus on backward compatibility, performance, and fault tolerance; improved average API response times by ~25\%.
+        \item Worked on event-driven components using Apache Kafka for asynchronous processing
+  and system decoupling.
+        \item Applied multithreading and concurrent processing techniques to handle high-throughput backend workflows efficiently.
+        \item Optimized SQL Server queries and schemas by introducing indexing and performance
+  logging, significantly reducing latency in critical flows.
+        \item Actively collaborated with Product Owners and cross-functional teams in Agile/Scrum
+  environments to deliver end-to-end backend features.
+        \item Debugged and resolved complex production issues related to APIs, databases, and
+  messaging systems, improving overall system stability.
+        \item Utilized Docker for local development and environment consistency; worked with Git
+  and CI pipelines for version control and automated builds.
+    \end{highlights}
+
+    \vspace{0.3 cm}
+
+    \textbf{Software Engineer (Internship)}| URBANRIDER TECHNOLOGIES LLP -- Bangalore | Feb 2021 - Jan 2022
+    \begin{highlights}
+        \item Designed and developed full-stack mobile applications, handling both front-end and back-end components.
+        \item Developed a mobile platform connecting individuals in need of blood, plasma, and platelets with potential donors, ensuring seamless and user-friendly interaction.
+        \item Utilized Flutter SDK and Dart for efficient and responsive front-end development.
+        \item Implemented a robust back-end using Firebase features, including Cloud Firestore, Cloud Functions, Dynamic Links, Remote Config, Crashlytics, Firebase Messaging, and Hosting.
+        \item Integrated Google Directions API to enhance location-based services.
+    \end{highlights}
+
+    \section{Education}
+
+    \textbf{B.Tech (Bachelor of Technology) in Computer Science} | Sharda University, Noida | Sept 2018 - May 2022
+    
+    Coursework: Data Structures and Algorithms (DSA), OOPS, Operating Systems, Computer Networking
+
+\end{document}
